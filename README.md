@@ -1,5 +1,3 @@
-# Deep Learning Final Project - 6610545324
-
 # Deep Learning Final Project Report:  
 ## Popularity-Conditional Reddit Comment Generation
 
@@ -84,7 +82,7 @@ Two separate `nn.Linear` layers are added on top of the concatenated feature vec
 - 2 for sentiment
 - 2 for popularity
 
-![discriminator_architecture_diagram](.\asset\discriminator_architecture_diagram.png)
+![discriminator_architecture_diagram](./asset/discriminator_architecture_diagram.png)
 ---
 
 ## Generative Model (Generator)
@@ -209,9 +207,9 @@ Both models were trained on the dataset while conditioning output on sentiment a
 - **Loss from Training:**  
   Training and validation loss curves were tracked and visualized for both the discriminator and the generator model.
     - Disciminator
-![discriminator_train_loss](.\asset\discriminator_train_loss.png)
+![discriminator_train_loss](./asset/discriminator_train_loss.png)
     - Generator
-![generator_train_loss](.\asset\generator_train_loss.png)
+![generator_train_loss](./asset/generator_train_loss.png)
 
 ## Evaluation Metrics
 
@@ -224,11 +222,11 @@ Both models were trained on the dataset while conditioning output on sentiment a
 These metrics were evaluated for both:
 - sentiment prediction
 
-![discriminator_eval_sentiment](.\asset\discriminator_eval_sentiment.png)
+![discriminator_eval_sentiment](./asset/discriminator_eval_sentiment.png)
 
 - popularity prediction
 
-![discriminator_eval_popular](.\asset\discriminator_eval_popular.png)
+![discriminator_eval_popular](./asset/discriminator_eval_popular.png)
 
 ### Generator
 The CNN classifier was used to evaluate the performance of the generator model.
@@ -242,11 +240,11 @@ The metrics are similar to the classification metrics:
 These metrics were evaluated for both:
 - sentiment prediction
 
-![generator_eval_sentiment](.\asset\generator_eval_sentiment.png)
+![generator_eval_sentiment](./asset/generator_eval_sentiment.png)
 
 - popularity prediction
 
-![generator_eval_popular](.\asset\generator_eval_popular.png)
+![generator_eval_popular](./asset/generator_eval_popular.png)
 ---
 
 # 7. Reference Articles & Related Work
